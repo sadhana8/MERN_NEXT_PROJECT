@@ -1,0 +1,15 @@
+ 
+ npm install tailwindcss @tailwindcss/vite
+ npm i react-icons axios moment emoji-picker-react react-router-dom recharts react-hot-toast
+
+backend
+npm i express jsonwebtoken mongoose dotenv cors bcryptjs multer xlsx
+ npm i nodemon --save-dev
+
+ password :-  RQ1ONl9ZSt8wjs1G
+
+ jwt_secret
+ node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+ 7c90b0dcfa6a51da7b3ae5e42a77363a55bf941aec6d622a327814c952092ca81b7d20dd23db472dc3e4a3f8809a697e9c43c6e667795e317e4b19372d52274d
+
+
